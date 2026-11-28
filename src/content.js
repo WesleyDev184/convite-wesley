@@ -27,7 +27,7 @@ export const content = {
   },
   rsvp: {
     title: 'Confirme sua presença',
-    deadlineLabel: 'Confirme até 26/12/2026',
+    deadlineLabel: 'Confirme até 15/12/2026',
     tallyEmbedUrl:
       'https://tally.so/embed/Qo7JpG?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1',
     tallyFormUrl: 'https://tally.so/r/Qo7JpG',
